@@ -1,4 +1,4 @@
-import image from "../../assets/image/profile.png";
+import image from "../../assets/image/portfolio.jpg";
 import { projects } from "../../constants/project";
 import Emoji from "../subComponents/Emoji";
 import Experience from "../subComponents/Experience";
